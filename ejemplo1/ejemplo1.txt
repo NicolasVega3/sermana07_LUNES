@@ -1,0 +1,1 @@
+se pide escribir un diagrama de flujo que permita ingresar 5 notas y nos muestre el promedio de las notas ingresadas

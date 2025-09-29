@@ -1,0 +1,7 @@
+construir el diagrama de flujo para calcular el factorial de cualquier número entero. Por ejemplo calcular el factorial de 5
+
+5!= 1 * 2 * 3 * 4 * 5
+
+ejemplo3:
+
+se pide construir un diagrama de flujo que permite ingresar un número entero cualesquiera y nos muestre la multiplicación de dicho numero del 1 hasta el 12
